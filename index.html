@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escapa de Jhayco</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <h1>Escapa de Jhayco</h1>
+
+  <div id="main-container">
+    
+    <div id="game-area">
+      <div id="player" class="character"></div>
+      <div id="jhayco" class="character"></div>
+    </div>
+
+    <div id="config-panel">
+      <h2>Configuración</h2>
+
+      <label for="playerSpeedRange">Velocidad del jugador:</label>
+      <input type="range" id="playerSpeedRange" min="10" max="100" value="40">
+      <span id="playerSpeedValue">40</span> px/movimiento
+
+      <label for="enemySpeedRange">Velocidad del enemigo:</label>
+      <input type="range" id="enemySpeedRange" min="0.5" max="10" value="1" step="0.5">
+      <span id="enemySpeedValue">1</span> px/frame
+
+      <label for="musicToggle">Música de fondo:</label>
+      <input type="checkbox" id="musicToggle"> Activar
+    </div>
+  </div>
+
+  <audio id="music" loop>
+    <source src="JhaycoAudio.m4a" type="audio/mp4">
+  </audio>
+
+  <script src="index.js"></script>
+</body>
+</html>
